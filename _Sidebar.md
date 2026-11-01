@@ -8,6 +8,8 @@
 - [Rules](Rules)
 - [Layers](Layers)
 - [Permissions](Permissions)
+- [Entities](Entities)
+- [Where entities are kept](Where-entities-are-kept)
 - [Verification and trials](Verification-and-trials)
 - [The AI features](The-AI-features)
 - [Offline mode](Offline-mode)
@@ -21,7 +23,9 @@
 - [Modules](Modules)
 - [Module maildir](Module-maildir)
 - [Module praksis](Module-praksis)
+- [Module entity](Module-entity)
 
 **Developing**
 
 - [Writing the documentation](Writing-the-documentation)
+- [Writing an entity storage](Writing-an-entity-storage)
