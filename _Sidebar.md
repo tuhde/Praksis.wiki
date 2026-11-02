@@ -10,6 +10,7 @@
 - [Permissions](Permissions)
 - [Entities](Entities)
 - [Where entities are kept](Where-entities-are-kept)
+- [Other daemons](Other-daemons)
 - [Verification and trials](Verification-and-trials)
 - [The AI features](The-AI-features)
 - [Offline mode](Offline-mode)
