@@ -12,6 +12,7 @@
 - [Where entities are kept](Where-entities-are-kept)
 - [Other daemons](Other-daemons)
 - [Using Praksis in a browser](Using-Praksis-in-a-browser)
+- [Letting an agent use Praksis (MCP)](Letting-an-agent-use-Praksis-MCP)
 - [Verification and trials](Verification-and-trials)
 - [The AI features](The-AI-features)
 - [Offline mode](Offline-mode)
