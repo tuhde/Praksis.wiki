@@ -13,6 +13,7 @@
 - [Other daemons](Other-daemons)
 - [Using Praksis in a browser](Using-Praksis-in-a-browser)
 - [Letting an agent use Praksis (MCP)](Letting-an-agent-use-Praksis-MCP)
+- [Talking to Claude in the terminal (the Claude Shell)](Talking-to-Claude-in-the-terminal-the-Claude-Shell)
 - [Verification and trials](Verification-and-trials)
 - [The AI features](The-AI-features)
 - [Offline mode](Offline-mode)
